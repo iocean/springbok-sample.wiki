@@ -1,2 +1,2 @@
 * [Backend](Backend)
-* [Fronted](Frontend)
+* [Frontend](Frontend)
