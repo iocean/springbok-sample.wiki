@@ -40,7 +40,3 @@ Pour utiliser les modules Springbok il faut configurer l'accès au nexus IOcean 
     </repository>
 </repositories>
 ```
-
-# Guides
-
-* [Configurer un poste de développement](configurer-poste-dev)
