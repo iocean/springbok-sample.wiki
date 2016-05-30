@@ -15,13 +15,13 @@ Exemple de base d'utilisation des modules clients Springbok.
 # Tâches Gulp
 ```bash
 $ gulp # lance l'application en mode développement
-$ gulp --rec # lance l'application en mode recette
+$ gulp --int # lance l'application en mode intégration
 $ gulp --prod # lance l'application en mode production
 $ gulp lint # ESLint
 $ gulp unit # tests unitaires
 $ gulp test # tests (ESLint & tests unitaires)
 $ gulp build # construit l'application en mode développement
-$ gulp build --rec # construit l'application en mode recette
+$ gulp build --int # construit l'application en mode intégration
 $ gulp build --prod # construit l'application en mode production
 $ gulp clean # nettoie le répertoire de build 
 $ gulp lint # ESLint tous les fichiers JavaScript
